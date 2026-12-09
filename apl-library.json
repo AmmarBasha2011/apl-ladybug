@@ -1,20 +1,20 @@
 {
-  "name": "ladybug",
-  "package": "ladybug",
-  "version": "1.0.0",
-  "title": "مكتبة ladybug — مكتبة ladybug للغة APL للغة APL",
-  "description": "مكتبة ladybug للغة APL. كلمات عربية للغة APL تلف حزمة ladybug.",
-  "entry": "ladybug_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ladybug"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ladybug"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ladybug"
+ "name": "ladybug",
+ "package": "ladybug",
+ "version": "1.0.0",
+ "title": "مكتبة ladybug للغة APL",
+ "description": "مكتبة ladybug للغة APL. كلمات عربية للغة APL تلف حزمة ladybug.",
+ "entry": "ladybug_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ladybug"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ladybug"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ladybug"
 }
