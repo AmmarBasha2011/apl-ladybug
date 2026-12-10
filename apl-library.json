@@ -3,7 +3,7 @@
  "package": "ladybug",
  "version": "1.0.0",
  "title": "مكتبة ladybug للغة APL",
- "description": "مكتبة ladybug للغة APL. كلمات عربية للغة APL تلف حزمة ladybug.",
+ "description": "قاعدة بيانات رسوم بيانية سريعة بأسماء عربية: تخطيط الجداول والاتصال غير المتزامن.",
  "entry": "ladybug_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
